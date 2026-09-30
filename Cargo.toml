@@ -1,0 +1,18 @@
+[workspace]
+resolver = "2"
+members = ["crates/tremor-core", "crates/tremor-cli", "crates/tremor-python"]
+# El cdylib de PyO3 lo construye maturin, no el cargo gate por defecto —
+# se deja fuera de default-members (patrón nowcast) para que
+# cargo build/test/clippy sin flags sigan sin necesitar Python de build.
+default-members = ["crates/tremor-core", "crates/tremor-cli"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/franciscoparrao/tremor"
+
+# Reuso futuro del ecosistema (activar al integrar — ver CLAUDE.md):
+# [workspace.dependencies]
+# geostat-rs   = { path = "../geostat-rs" }  # correlacion espacial (Jayaram-Baker)
+# surtgis-core = { path = "../surtgis" }      # Vs30 desde DEM (pendiente)

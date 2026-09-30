@@ -1,0 +1,23 @@
+[package]
+name = "tremor-python"
+description = "Python bindings (PyO3) for tremor — ground-motion fields / ShakeMap"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "tremor"
+crate-type = ["cdylib"]
+
+[dependencies]
+tremor-core = { path = "../tremor-core" }
+# Sites/stations/campos cruzan el límite como arrays numpy, no listas
+# elemento a elemento — una malla de miles de sitios es inmanejable si no.
+numpy = "0.23"
+
+[dependencies.pyo3]
+version = "0.23"
+# abi3-py39: un wheel sirve para CPython 3.9+; extension-module deja los
+# símbolos de libpython para resolverse al importar (sin dependencia de
+# link-time). Mismo patrón que nowcast-python/geostat-python.
+features = ["extension-module", "abi3-py39"]

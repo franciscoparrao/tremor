@@ -1,0 +1,20 @@
+[build-system]
+requires = ["maturin>=1.5,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "tremor"
+description = "Ground-motion fields / ShakeMap engine in Rust, with Python bindings"
+requires-python = ">=3.9"
+license = { text = "MIT OR Apache-2.0" }
+classifiers = [
+    "Programming Language :: Rust",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: GIS",
+]
+dynamic = ["version"]
+
+[tool.maturin]
+# El crate vive en un workspace de Cargo; apunta maturin a su manifest.
+manifest-path = "Cargo.toml"
+features = ["pyo3/extension-module"]

@@ -1,0 +1,103 @@
+# bssa14_ss_m6.5
+bssa14_ss_m6.5 PGA site0 ln_median=-1.8033663760 phi=0.4950000000 tau=0.3480000000
+bssa14_ss_m6.5 PGA site1 ln_median=-3.6109096190 phi=0.4950000000 tau=0.3480000000
+bssa14_ss_m6.5 PGV site0 ln_median=2.6992310286 phi=0.5520000000 tau=0.3460000000
+bssa14_ss_m6.5 PGV site1 ln_median=0.7292354190 phi=0.5520000000 tau=0.3460000000
+bssa14_ss_m6.5 SA(0.3) site0 ln_median=-0.9839397012 phi=0.5610000000 tau=0.2290000000
+bssa14_ss_m6.5 SA(0.3) site1 ln_median=-2.8523624291 phi=0.5610000000 tau=0.2290000000
+bssa14_ss_m6.5 SA(1.0) site0 ln_median=-1.9304710758 phi=0.6250000000 tau=0.2980000000
+bssa14_ss_m6.5 SA(1.0) site1 ln_median=-3.9525081643 phi=0.6250000000 tau=0.2980000000
+bssa14_ss_m6.5 SA(3.0) site0 ln_median=-3.4312079873 phi=0.6190000000 tau=0.3440000000
+bssa14_ss_m6.5 SA(3.0) site1 ln_median=-5.4389061106 phi=0.6190000000 tau=0.3440000000
+
+# bssa14_rev_m7.5
+bssa14_rev_m7.5 PGA site0 ln_median=-3.1187305991 phi=0.4950000000 tau=0.3480000000
+bssa14_rev_m7.5 PGV site0 ln_median=1.5118795528 phi=0.5520000000 tau=0.3460000000
+bssa14_rev_m7.5 SA(0.3) site0 ln_median=-2.4070995339 phi=0.5610000000 tau=0.2290000000
+bssa14_rev_m7.5 SA(1.0) site0 ln_median=-3.3097134924 phi=0.6250000000 tau=0.2980000000
+bssa14_rev_m7.5 SA(3.0) site0 ln_median=-4.4750005396 phi=0.6190000000 tau=0.3440000000
+
+# bssa14_nor_m4.2
+bssa14_nor_m4.2 PGA site0 ln_median=-4.2805622822 phi=0.6506367595 tau=0.3980000000
+bssa14_nor_m4.2 PGV site0 ln_median=-0.6090364766 phi=0.5932991537 tau=0.4010000000
+bssa14_nor_m4.2 SA(0.3) site0 ln_median=-3.8767622394 phi=0.6433119711 tau=0.3630000000
+bssa14_nor_m4.2 SA(1.0) site0 ln_median=-5.8198723287 phi=0.5403247884 tau=0.4980000000
+bssa14_nor_m4.2 SA(3.0) site0 ln_median=-8.0423749963 phi=0.5340000000 tau=0.5370000000
+
+# ask14_ss_m6.5_ztor5
+ask14_ss_m6.5_ztor5 PGA site0 ln_median=-1.7473845664 phi=0.5060491273 tau=0.3615069016
+ask14_ss_m6.5_ztor5 PGA site1 ln_median=-3.7525905935 phi=0.5200000000 tau=0.3875000000
+ask14_ss_m6.5_ztor5 PGV site0 ln_median=2.5766861506 phi=0.5100000000 tau=0.3800000000
+ask14_ss_m6.5_ztor5 PGV site1 ln_median=0.6491485796 phi=0.5100000000 tau=0.3800000000
+ask14_ss_m6.5_ztor5 SA(0.3) site0 ln_median=-0.8631195398 phi=0.5742984592 tau=0.3802027014
+ask14_ss_m6.5_ztor5 SA(0.3) site1 ln_median=-3.1336682222 phi=0.5800000000 tau=0.3875000000
+ask14_ss_m6.5_ztor5 SA(1.0) site0 ln_median=-2.0560431690 phi=0.6300000000 tau=0.3875000000
+ask14_ss_m6.5_ztor5 SA(1.0) site1 ln_median=-4.1122981422 phi=0.6300000000 tau=0.3875000000
+ask14_ss_m6.5_ztor5 SA(3.0) site0 ln_median=-3.5406863480 phi=0.6400000000 tau=0.3875000000
+ask14_ss_m6.5_ztor5 SA(3.0) site1 ln_median=-5.5554435108 phi=0.6400000000 tau=0.3875000000
+
+# ask14_rev_m7.8_measured
+ask14_rev_m7.8_measured PGA site0 ln_median=-2.0349084629 phi=0.4816773313 tau=0.3202469671
+ask14_rev_m7.8_measured PGV site0 ln_median=3.0184130506 phi=0.5095607130 tau=0.3791489255
+ask14_rev_m7.8_measured SA(0.3) site0 ln_median=-0.8990545095 phi=0.4936517849 tau=0.3149295825
+ask14_rev_m7.8_measured SA(1.0) site0 ln_median=-1.4831848806 phi=0.5571828091 tau=0.3499426208
+ask14_rev_m7.8_measured SA(3.0) site0 ln_median=-2.5780089883 phi=0.5760000000 tau=0.3600000000
+
+# ask14_ss_m4.5
+ask14_ss_m4.5 PGA site0 ln_median=-4.4757554281 phi=0.6943871242 tau=0.4688757991
+ask14_ss_m4.5 PGV site0 ln_median=-1.1262803968 phi=0.6240000000 tau=0.3800000000
+ask14_ss_m4.5 SA(0.3) site0 ln_median=-4.0765732442 phi=0.7000000000 tau=0.4700000000
+ask14_ss_m4.5 SA(1.0) site0 ln_median=-6.0818305441 phi=0.6142500000 tau=0.4700000000
+ask14_ss_m4.5 SA(3.0) site0 ln_median=-8.2083841325 phi=0.5710000000 tau=0.4700000000
+
+# ask14_hw_low_t3
+ask14_hw_low_t3 PGA site0 ln_median=-1.3246654759 phi=0.4997446536 tau=0.3344982295
+ask14_hw_low_t3 PGV site0 ln_median=2.8883579190 phi=0.5100000000 tau=0.3800000000
+ask14_hw_low_t3 SA(0.3) site0 ln_median=-0.3702030967 phi=0.5713603156 tau=0.3603876702
+ask14_hw_low_t3 SA(1.0) site0 ln_median=-1.5057276565 phi=0.6300000000 tau=0.3710000000
+ask14_hw_low_t3 SA(3.0) site0 ln_median=-3.1404502173 phi=0.6400000000 tau=0.3710000000
+
+# ask14_hw_beyond_r2
+ask14_hw_beyond_r2 PGA site0 ln_median=-2.2753002734 phi=0.5114567619 tau=0.3558857667
+ask14_hw_beyond_r2 PGV site0 ln_median=2.2339001188 phi=0.5100000000 tau=0.3800000000
+ask14_hw_beyond_r2 SA(0.3) site0 ln_median=-1.3566281705 phi=0.5763483244 tau=0.3665326617
+ask14_hw_beyond_r2 SA(1.0) site0 ln_median=-2.3610273561 phi=0.6300000000 tau=0.3710000000
+ask14_hw_beyond_r2 SA(3.0) site0 ln_median=-3.7133393375 phi=0.6400000000 tau=0.3710000000
+
+# ask14_hw_mid_t3_ry0
+ask14_hw_mid_t3_ry0 PGA site0 ln_median=-1.4372560280 phi=0.4953807005 tau=0.3166300157
+ask14_hw_mid_t3_ry0 PGV site0 ln_median=2.9711374914 phi=0.5100000000 tau=0.3800000000
+ask14_hw_mid_t3_ry0 SA(0.3) site0 ln_median=-0.4235491461 phi=0.5559587795 tau=0.3309616761
+ask14_hw_mid_t3_ry0 SA(1.0) site0 ln_median=-1.3918500203 phi=0.6300000000 tau=0.3600000000
+ask14_hw_mid_t3_ry0 SA(3.0) site0 ln_median=-2.8934247816 phi=0.6400000000 tau=0.3600000000
+
+# montalva17_inter_m8.3
+montalva17_inter_m8.3 PGA site0 ln_median=-1.3390352507 phi=0.6911808000 tau=0.4746220900
+montalva17_inter_m8.3 PGA site1 ln_median=-2.1057830186 phi=0.6911808000 tau=0.4746220900
+montalva17_inter_m8.3 PGA site2 ln_median=-3.6435948140 phi=0.6911808000 tau=0.4746220900
+montalva17_inter_m8.3 SA(0.3) site0 ln_median=-0.4724517899 phi=0.7209324800 tau=0.4254947100
+montalva17_inter_m8.3 SA(0.3) site1 ln_median=-1.1212195622 phi=0.7209324800 tau=0.4254947100
+montalva17_inter_m8.3 SA(0.3) site2 ln_median=-2.9098314968 phi=0.7209324800 tau=0.4254947100
+montalva17_inter_m8.3 SA(1.0) site0 ln_median=-1.6016434395 phi=0.6350401500 tau=0.5014330500
+montalva17_inter_m8.3 SA(1.0) site1 ln_median=-2.0873673194 phi=0.6350401500 tau=0.5014330500
+montalva17_inter_m8.3 SA(1.0) site2 ln_median=-3.4795426800 phi=0.6350401500 tau=0.5014330500
+montalva17_inter_m8.3 SA(3.0) site0 ln_median=-3.2179305415 phi=0.5365888200 tau=0.5036520700
+montalva17_inter_m8.3 SA(3.0) site1 ln_median=-3.7423311620 phi=0.5365888200 tau=0.5036520700
+montalva17_inter_m8.3 SA(3.0) site2 ln_median=-4.9391076840 phi=0.5365888200 tau=0.5036520700
+
+# montalva17_inter_backarc
+montalva17_inter_backarc PGA site0 ln_median=-3.4755943426 phi=0.6911808000 tau=0.4746220900
+montalva17_inter_backarc SA(0.3) site0 ln_median=-2.5961160767 phi=0.7209324800 tau=0.4254947100
+montalva17_inter_backarc SA(1.0) site0 ln_median=-2.6556902780 phi=0.6350401500 tau=0.5014330500
+montalva17_inter_backarc SA(3.0) site0 ln_median=-4.0360329120 phi=0.5365888200 tau=0.5036520700
+
+# montalva17_slab_m7.0_z100
+montalva17_slab_m7.0_z100 PGA site0 ln_median=-1.6541304606 phi=0.6911808000 tau=0.4746220900
+montalva17_slab_m7.0_z100 PGA site1 ln_median=-3.0740033104 phi=0.6911808000 tau=0.4746220900
+montalva17_slab_m7.0_z100 SA(0.3) site0 ln_median=-1.2808332872 phi=0.7209324800 tau=0.4254947100
+montalva17_slab_m7.0_z100 SA(0.3) site1 ln_median=-2.6706033372 phi=0.7209324800 tau=0.4254947100
+montalva17_slab_m7.0_z100 SA(1.0) site0 ln_median=-2.6980829318 phi=0.6350401500 tau=0.5014330500
+montalva17_slab_m7.0_z100 SA(1.0) site1 ln_median=-4.0369676657 phi=0.6350401500 tau=0.5014330500
+montalva17_slab_m7.0_z100 SA(3.0) site0 ln_median=-4.2841548210 phi=0.5365888200 tau=0.5036520700
+montalva17_slab_m7.0_z100 SA(3.0) site1 ln_median=-5.5235370074 phi=0.5365888200 tau=0.5036520700
+

@@ -1,0 +1,11 @@
+[package]
+name = "tremor-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Ground-motion fields / ShakeMap — core algorithms and GMPE kernel, no I/O"
+
+[dependencies]
+# Motor hermano (path-dep, patrón nowcast): kriging + variogramas para el
+# condicionamiento a estaciones. Sin I/O.
+geostat-core = { path = "../../../geostat-rs/crates/geostat-core", default-features = false }

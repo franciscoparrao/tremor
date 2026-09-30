@@ -1,0 +1,17 @@
+[package]
+name = "tremor-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "CLI for tremor — ground-motion fields / ShakeMap"
+
+[[bin]]
+name = "tremor"
+path = "src/main.rs"
+
+[dependencies]
+tremor-core = { path = "../tremor-core" }
+# Motores hermanos (path-dep) para `tremor vs30`: lectura GeoTIFF + pendiente
+# Horn desde DEM. Backend nativo (tiff), sin GDAL.
+surtgis-core = { path = "../../../surtgis/crates/core", default-features = false }
+surtgis-algorithms = { path = "../../../surtgis/crates/algorithms", default-features = false }
