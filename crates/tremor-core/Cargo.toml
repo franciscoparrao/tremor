@@ -8,4 +8,4 @@ description = "Ground-motion fields / ShakeMap — core algorithms and GMPE kern
 [dependencies]
 # Motor hermano (path-dep, patrón nowcast): kriging + variogramas para el
 # condicionamiento a estaciones. Sin I/O.
-geostat-core = { path = "../../../geostat-rs/crates/geostat-core", default-features = false }
+geostat-core = { git = "https://github.com/franciscoparrao/geostat-rs", rev = "163df901e026aed4b35d1df81546d5b5e882b8ef", default-features = false }

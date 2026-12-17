@@ -13,5 +13,5 @@ path = "src/main.rs"
 tremor-core = { path = "../tremor-core" }
 # Motores hermanos (path-dep) para `tremor vs30`: lectura GeoTIFF + pendiente
 # Horn desde DEM. Backend nativo (tiff), sin GDAL.
-surtgis-core = { path = "../../../surtgis/crates/core", default-features = false }
-surtgis-algorithms = { path = "../../../surtgis/crates/algorithms", default-features = false }
+surtgis-core = { version = "1.11", default-features = false }
+surtgis-algorithms = { version = "1.11", default-features = false }

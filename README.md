@@ -86,3 +86,15 @@ Coeficientes transcritos de los suplementos oficiales vía OpenQuake hazardlib
 (gsim/boore_2014, abrahamson_2014, abrahamson_2015, montalva_2017) y USGS
 esi-shakelib (gmice/wgrw12). Valores de referencia de los tests generados con
 `validation/reference/gmpe_reference.py`.
+
+## Licencia
+
+El código se distribuye bajo MIT o Apache-2.0, a elección de quien lo use (`LICENSE-MIT`, `LICENSE-APACHE`).
+
+### Datos de terceros
+
+- `validation/data/*/grid.xml` y coeficientes de ShakeMap: U.S. Geological Survey (dominio público).
+
+## Citación
+
+Parra, F. (2026). tremor. https://github.com/franciscoparrao/tremor
