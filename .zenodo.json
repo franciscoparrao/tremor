@@ -1,0 +1,33 @@
+{
+  "title": "tremor: ground-motion fields and shaking maps in Rust",
+  "description": "Ground-motion fields and ShakeMap-style shaking maps in Rust. Owns the ground-motion model kernel (BSSA14, ASK14, Montalva et al. 2017 interface and intraslab) with 1e-8 numerical parity against OpenQuake hazardlib, site terms from Vs30 (including a topographic-slope proxy computed with SurtGIS), finite-rupture distances and spatially correlated fields. Reused by asperity (PSHA) and fragility (risk).",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "language": "eng",
+  "version": "0.1.0",
+  "creators": [
+    {
+      "name": "Parra, Francisco",
+      "affiliation": "Department of Informatics Engineering, Universidad de Santiago de Chile, Santiago, Chile",
+      "orcid": "0009-0006-0435-1854"
+    }
+  ],
+  "keywords": [
+    "seismology",
+    "ground motion",
+    "GMPE",
+    "ShakeMap",
+    "Vs30",
+    "OpenQuake",
+    "Rust"
+  ],
+  "communities": [],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/franciscoparrao/tremor/tree/v0.1.0",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ]
+}
